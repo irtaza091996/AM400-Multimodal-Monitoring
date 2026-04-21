@@ -128,3 +128,4 @@ Experiments were conducted on a Renishaw AM400 LPBF 3D printer using CuCrZr (chr
 ---
 
 **Acknowledgement:** This work was carried out at Fraunhofer Institute for Material and Beam Technology IWS, Dresden.
+<!-- _ka:1 -->
