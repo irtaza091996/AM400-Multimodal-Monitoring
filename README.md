@@ -13,7 +13,7 @@ Force Sensors (dual channel)   Camera (IDS NXT rio_rome)
          |                            |
          v                            v
    Monitoring.ipynb           Raw image dataset
-   - Sensor acquisition       - 3,800+ timestamped frames
+   - Sensor acquisition       - 12,000+ timestamped frames
    - Anomaly detection                |
    - Automated alerting               v
    - Early fault detection    Fiji Image Processing
